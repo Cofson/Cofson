@@ -12,6 +12,18 @@ AI agents write code faster than people can review it. Networks announce upgrade
 | **Crypto and finance** | [pq-council](https://github.com/Cofson/pq-council) · [pqcouncil.com](https://pqcouncil.com/) | Who is ready for quantum computers, and what is the evidence? |
 | | [launch-risk-radar](https://github.com/Cofson/launch-risk-radar) | What is known, and not known, about this new token? |
 
+## One person, a team of agents
+
+I run these projects on my own, with AI agents doing much of the legwork: they write code, research and draft. I set the direction, decide what gets built and answer for the result.
+
+That is why these tools exist. When agents do the work, someone has to check it:
+
+- **Before the work:** spec-council turns the idea into an agreed spec and a cost estimate.
+- **After the work:** spec-council checks the result against the spec, and code-council reviews the code.
+- **Over time:** noetivus shows what the agents cost.
+
+PQ Council and Launch Risk Radar apply the same rule outside my own work: no claim without evidence, and unknown stays unknown.
+
 ## How the agent tools fit together
 
 ```mermaid
