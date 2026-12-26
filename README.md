@@ -51,4 +51,4 @@ About ten years as a technical product and program manager, mostly on blockchain
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/filip-dimitrijevi%C4%87-8ba3a4b3) · agent tools: [filip@noetivus.com](mailto:filip@noetivus.com) · PQ Council: [filip@pqcouncil.com](mailto:filip@pqcouncil.com)
+[LinkedIn](https://www.linkedin.com/in/filip-dimitrijevic-8ba3a4b3/) · agent tools: [filip@noetivus.com](mailto:filip@noetivus.com) · PQ Council: [filip@pqcouncil.com](mailto:filip@pqcouncil.com)
