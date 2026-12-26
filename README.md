@@ -49,8 +49,6 @@ Each tool also works on its own.
 
 About ten years as a technical product and program manager, mostly on blockchain protocols and infrastructure: IOG (Cardano), Parity (Polkadot), Matter Labs (zkSync) and the Institute of Free Technology, where I led the RFC specification process for the Nomos/Logos blockchain. The spec-first habit in these tools comes from that work.
 
-Side project: [parry-protocol](https://github.com/Cofson/parry-protocol), a utility-AI duelist for first-person and VR melee combat in Unity.
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/filip-dimitrijevi%C4%87-8ba3a4b3) · agent tools: [filip@noetivus.com](mailto:filip@noetivus.com) · PQ Council: [filip@pqcouncil.com](mailto:filip@pqcouncil.com)
